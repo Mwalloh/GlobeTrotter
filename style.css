@@ -1,0 +1,9 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+}

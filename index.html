@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<title>GlobeTrotter</title>
+	</head>
+	<body>
+		<header>
+			<h1>Infinite Country Explorer</h1>
+
+			<section id="search-box">
+				<form id="countryForm">
+					<input
+						type="text"
+						name="country"
+						id="country"
+						required
+						placeholder="e.g. Canada"
+					/>
+					<button class="search-btn btn">Search</button>
+				</form>
+				<div id="countryNotFoundMessageContainer"></div>
+			</section>
+		</header>
+
+		<main id="country-info">
+			<div id="countryNameContainer"></div>
+
+			<div id="countryFlagImageContainer"></div>
+
+			<div id="capitalCityContainer"></div>
+
+			<div id="populationContainer"></div>
+
+			<div id="continentsContainer"></div>
+
+			<div id="nativeNamesContainer"></div>
+
+			<div id="currencyContainer"></div>
+
+			<div id="languagesContainer"></div>
+
+			<div id="measurementUnitsContainer"></div>
+
+			<div id="drivingSideContainer"></div>
+
+			<div id="borderButtonsContainer"></div>
+		</main>
+
+		<script src="script.js" type="module"></script>
+	</body>
+</html>
